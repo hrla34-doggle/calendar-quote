@@ -3,3 +3,5 @@ node_modules
 .DS_Store
 public/.DS_Store
 users.csv
+newrelic.js
+config.bat
